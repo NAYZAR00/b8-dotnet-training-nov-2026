@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "mode": "single",
+  "single": "Nov2026.ConsoleApp/Nov2026.ConsoleApp.csproj",
+  "projects": [
+    {
+      "project": "Nov2026.ConsoleApp/Nov2026.ConsoleApp.csproj",
+      "action": "debug",
+      "framework": "net8.0",
+      "profile": "",
+      "openBrowser": false
+    }
+  ]
+}
